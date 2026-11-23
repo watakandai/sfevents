@@ -1,8 +1,7 @@
 {
-  "updated_at": "2026-11-19T22:10:08+00:00",
+  "updated_at": "2026-11-23T21:16:36+00:00",
   "ranked_by": [
-    "groq:openai/gpt-oss-120b",
-    "gemini:gemini-3.6-flash"
+    "groq:openai/gpt-oss-120b"
   ],
-  "new_count": 83
+  "new_count": 78
 }
